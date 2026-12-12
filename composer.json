@@ -1,0 +1,11 @@
+{
+    "name": "docjawwad/unicodekruti",
+    "description": "Convert Hindi text between Unicode and KrutiDev 010 in PHP. Free online converter at unicodekruti.com",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://unicodekruti.com/",
+    "authors": [{"name": "Jawwad Ahmad", "homepage": "https://unicodekruti.com/"}],
+    "require": {"php": ">=7.4"},
+    "autoload": {"psr-4": {"UnicodeKruti\\": "src/"}},
+    "keywords": ["krutidev", "unicode", "hindi", "font-converter", "devanagari"]
+}
